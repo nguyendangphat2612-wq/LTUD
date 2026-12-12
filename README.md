@@ -1,4 +1,4 @@
-# Mini-SuperMarket-NGUYENDANGPHAT
+# Mini-SuperMarket-dangphat
 
 Bài thực hành Buổi 1 + Buổi 2 – Lập trình Ứng dụng .NET Core: **Hệ thống Quản lý Siêu thị Mini** (Backend Web API + WinForms Client), Buổi 2 bổ sung **bảo mật JWT & phân quyền**.
 
