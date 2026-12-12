@@ -57,7 +57,7 @@ Bài thực hành Buổi 1 + Buổi 2 – Lập trình Ứng dụng .NET Core: *
 
 ## Upload lên GitHub
 
-●	Họ tên sinh viên: [Nguyen Viet Loc]
-●	Mã sinh viên: [2124110205]
+●	Họ tên sinh viên: [nguyen dang phat]
+●	Mã sinh viên: [2124110199]
 ●	Lớp học phần: [CCQ2411F]
 
