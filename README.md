@@ -49,7 +49,7 @@ Bài thực hành Buổi 1 + Buổi 2 – Lập trình Ứng dụng .NET Core: *
 
 ## Cách chạy
 
-1. Mở file `Mini-SuperMarket-nguyenvietloc.sln` bằng Visual Studio 2022.
+1. Mở file `Mini-SuperMarket-dangphat.sln` bằng Visual Studio 2022.
 2. Chuột phải Solution → **Configure Startup Projects…** → chọn **Multiple startup projects**, đặt `MiniSupermarket.API` (Start) và `MiniSupermarket.WinForms` (Start), API ở trên WinForms.
    - Hoặc chạy lần lượt: đặt `MiniSupermarket.API` làm Startup → **F5** (mở Swagger UI), sau đó chạy `MiniSupermarket.WinForms`.
 3. Kiểm thử trên Swagger UI: `https://localhost:7123/swagger`.
